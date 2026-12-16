@@ -3,453 +3,336 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- EDIT: page title and description (shown in Google) -->
 <title>Harjeet Singh | WordPress &amp; WooCommerce Developer</title>
 <meta name="description" content="WordPress and WooCommerce developer in India. Custom plugins, payment gateway integrations, migrations and online stores.">
+<meta name="theme-color" content="#0C1211">
+<link rel="canonical" href="https://singhharjeet1922.github.io/harjeetsingh.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Harjeet Singh | WordPress &amp; WooCommerce Developer">
+<meta property="og:description" content="WordPress and WooCommerce developer in India. Custom plugins, payment gateway integrations, migrations and online stores.">
+<meta property="og:url" content="https://singhharjeet1922.github.io/harjeetsingh.dev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F2B93B'/%3E%3Cpath d='M10 8v16M22 8v16M10 16h12' stroke='%2314120A' stroke-width='4' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
 <style>
-/* COLORS: change --accent to restyle the whole site */
-:root{--bg:#EEF2F1;--surface:#FFFFFF;--ink:#14211F;--muted:#51635F;--line:#CBD6D3;--accent:#0F6B5C;--on-accent:#FFFFFF;--mark:#F2C14E;
---head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Source Sans 3","Segoe UI",system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#0E1716;--surface:#16231F;--ink:#E8F0EE;--muted:#9DB0AB;--line:#26383A;--accent:#4FC3AB;--on-accent:#0E1716}}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
-a{color:inherit}
-.wrap {
-  max-width:70rem;
-  margin:0 auto;
-  padding:0 1.5rem;
-}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-h1{font:800 clamp(2.6rem,8vw,5.4rem)/1.02 var(--head);letter-spacing:-.03em;margin:0 0 1.25rem;max-width:14ch}
-h1 span{background:linear-gradient(transparent 62%,var(--mark) 62%)}
-h2{font:700 clamp(1.7rem,4vw,2.4rem)/1.15 var(--head);letter-spacing:-.02em;margin:0 0 .75rem}
-h3{font:700 1.2rem var(--head);margin:0 0 .4rem}
-.intro{color:var(--muted);max-width:36rem;margin:0 0 2.25rem}
-section{padding:4.5rem 0}section.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.muted{color:var(--muted)}.tag{color:var(--accent);font-weight:600;font-size:.95rem}
-.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:.5rem;font:600 1rem var(--body);cursor:pointer;text-decoration:none;background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);margin:0 .6rem .6rem 0}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn:hover{filter:brightness(1.1)}
-
-
-/* PARALLAX DEPTH */
-.hero-d{position:relative;min-height:90vh;display:flex;align-items:center;overflow:hidden}
-.hero-d .hero{position:relative;z-index:2;width:100%}
-.layer{position:absolute;z-index:1;will-change:transform;border:1px solid var(--line);background:var(--surface);border-radius:.8rem;padding:.9rem 1.1rem;color:var(--muted);font:600 .9rem ui-monospace,Menlo,Consolas,monospace;box-shadow:0 22px 40px -18px rgba(0,0,0,.45)}
-.layer i{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--line);margin-right:.3rem}
-.layer.hot{color:var(--accent);border-color:var(--accent)}
-.l1{top:10%;right:7%;width:14rem}.l2{top:44%;right:24%;width:11rem}.l3{top:68%;right:5%;width:13rem}
-.l4{top:20%;right:36%;width:9rem;opacity:.75}.l5{top:78%;right:34%;width:10rem;opacity:.8}
-.deco{border-radius:50%;padding:0;border:0;background:var(--accent);opacity:.12;box-shadow:none}
-.d1{width:18rem;height:18rem;top:-4rem;right:-5rem}.d2{width:9rem;height:9rem;bottom:2rem;left:-3rem;background:var(--mark);opacity:.25}
-#about{position:relative;overflow:hidden}#about .wrap{position:relative;z-index:2}
-@media (max-width:48rem){.layer:not(.deco){opacity:.3}}
-
-/* Header */
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:.9rem;padding-bottom:.9rem}
-.logo{font:800 1.15rem var(--head);text-decoration:none}
-nav a{margin-left:1.2rem;text-decoration:none;color:var(--muted);font-size:.98rem}nav a:hover{color:var(--ink)}
-@media (max-width:42rem){nav a{margin:0 1rem 0 0}}
-
-/* Hero + facts */
-.hero{padding:5.5rem 0 3rem}.hero .lead{max-width:38rem;color:var(--muted);font-size:1.2rem;margin:0 0 2rem}
-.facts{display:flex;flex-wrap:wrap;gap:2.5rem;padding:1.75rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts strong{display:block;font:700 1.9rem var(--head)}.facts span{color:var(--muted)}
-
-/* Trust strip */
-.logos {
-  display:flex;
-  flex-wrap:wrap;
-  gap:.6rem 2rem;
-  color:var(--muted);
-  font:700 1.1rem var(--head);
-  padding-top:1.5rem
-}
-
-/* Work cards (3D tilt) */
-.grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  gap: 20px;
-  /* display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));
-  gap:1.75rem;
-  perspective:1000px */
-}
-.card {
-  position:relative;
-  display:block;
-  flex: 0 0 30%;
-  text-decoration:none;
-  transform-style:preserve-3d;
-  transition:transform .15s ease-out,box-shadow .2s;
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:1rem;
-  /* padding:1.75rem; */
-  padding: 15px;
-  min-height:14rem;
-}
-section.alt .card {
-  background:var(--bg);
-}
-.card:hover {
-  box-shadow:0 25px 45px -20px rgba(0,0,0,.45);
-}
-.card .tag {
-  display:block;
-  margin-bottom:2.25rem;
-  transform:translateZ(60px);
-}
-.card h3 {
-  transform:translateZ(45px); 
-}.card p{margin:0;color:var(--muted);transform:translateZ(22px)}
-
-/* Services */
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2.25rem 2.5rem}.services p{margin:0;color:var(--muted)}
-
-/* Process (a true sequence, so numbered) */
-.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.5rem}
-.steps li{counter-increment:s;border-top:3px solid var(--accent);padding-top:1rem}
-.steps li::before{content:counter(s);font:800 2rem var(--head);color:var(--accent);display:block}
-.steps p{margin:0;color:var(--muted)}
-
-/* Pricing */
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem;align-items:stretch}
-.plan{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:2rem;display:flex;flex-direction:column}
-.plan.pick{border:2px solid var(--accent)}
-.plan .price{font:800 2.2rem var(--head);margin:.25rem 0}.plan ul{padding-left:1.1rem;color:var(--muted);margin:1rem 0 1.5rem;flex:1}
-.plan .btn{margin:0;text-align:center}
-
-/* Testimonials */
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.75rem}
-blockquote{margin:0;padding:1.5rem;border-left:4px solid var(--accent);background:var(--bg);border-radius:0 .75rem .75rem 0}
-section.alt blockquote{background:var(--bg)}blockquote p{margin:0 0 .75rem}blockquote footer{color:var(--muted);font-size:.95rem}
-
-/* About + skills */
-.about{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:start}.about p{margin:0 0 1rem;max-width:40rem}
-.skills{display:flex;flex-wrap:wrap;gap:.5rem}.skills li{list-style:none;border:1px solid var(--line);border-radius:2rem;padding:.3rem .9rem;color:var(--muted);font-size:.95rem}
-.skills{padding:0;margin:0}@media (max-width:48rem){.about{grid-template-columns:1fr}}
-
-/* FAQ */
-details{border-bottom:1px solid var(--line);padding:1.1rem 0}details:first-of-type{border-top:1px solid var(--line)}
-summary{cursor:pointer;font:700 1.1rem var(--head);list-style:none;display:flex;justify-content:space-between;gap:1rem}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--accent);font-size:1.4rem;line-height:1}
-details[open] summary::after{content:"\2212"}details p{margin:.75rem 0 0;color:var(--muted);max-width:40rem}
-
-/* Contact */
-.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}@media (max-width:48rem){.contact{grid-template-columns:1fr}}
-form{display:grid;gap:1rem}label{font-weight:600;display:grid;gap:.35rem}
-input,select,textarea{font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:.5rem;padding:.75rem .9rem;width:100%}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}textarea{min-height:8rem;resize:vertical}
-.links a{display:block;margin-bottom:.4rem}
-
-footer.site{padding:2.5rem 0;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
-footer.site .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* Project screenshots */
-.card{min-height:0}
-.shot{position:relative;aspect-ratio:16/10;border-radius:.6rem;overflow:hidden;margin-bottom:1.1rem;background:linear-gradient(135deg,var(--line),var(--bg));display:grid;place-items:center;text-align:center;padding:.75rem;color:var(--muted);font-size:.8rem;transform:translateZ(30px)}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.card .tag{margin-bottom:.3rem}
-.more{margin:2.5rem 0 0;max-width:46rem}.more a{color:var(--accent)}
-
-/* Resume popup */
-.rmodal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.65)}
-.rmodal[hidden]{display:none}
-.rbox{width:min(60rem,100%);height:min(92vh,56rem);display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:1rem;overflow:hidden;box-shadow:0 30px 70px -20px rgba(0,0,0,.7)}
-.rbar{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;padding:.75rem 1rem;border-bottom:1px solid var(--line)}
-.rbar strong{font:700 1.1rem var(--head)}.rbar #rmStatus{flex:1;min-width:8rem;font-size:.95rem}
-.rbar .btn{margin:0;padding:.55rem 1.1rem}
-.rbox iframe{flex:1;width:100%;border:0;background:#fff}
-.rnote{margin:0;padding:.6rem 1rem;font-size:.9rem;color:var(--muted);border-top:1px solid var(--line)}
-.rnote a{color:var(--accent)}
+/* Change --accent to recolour the whole site */
+:root{--accent:#F2B93B}
+body{margin:0;background:#0C1211}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+a{color:#F2B93B}a:hover{color:#FFD067}
+:focus-visible{outline:3px solid #4FC3AB;outline-offset:3px}
+.ghost{color:transparent;-webkit-text-stroke:1px #30433E}
+.nav,.btn,.chip{transition:color .12s cubic-bezier(.455,.03,.515,.955),background-color .12s cubic-bezier(.455,.03,.515,.955),border-color .12s cubic-bezier(.455,.03,.515,.955)}
+.nav:hover,.nav:focus-visible{background:#22302C;color:#fff !important}
+.btn-p:hover{background:color-mix(in srgb,var(--accent) 84%,#000) !important;border-color:transparent !important;color:#14120A !important}
+.btn-g:hover,.chip:hover{background:#22302C !important;border-color:var(--accent) !important;color:#fff !important}
+@property --spin{syntax:"<angle>";inherits:false;initial-value:0turn}
+@keyframes borderRotate{100%{--spin:1turn}}
+.spin-border::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;--glow:color-mix(in srgb,var(--accent) 75%,transparent);background:conic-gradient(from var(--spin),transparent 88%,var(--glow),var(--glow) 100%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:borderRotate 7s linear infinite}
+.fill{transition:background-color .2s}
+.fill:hover{background-color:color-mix(in srgb,var(--accent) 62%,#000) !important}
+.top{transition:opacity .25s,visibility .25s;opacity:0;visibility:hidden}.top[data-on="1"]{opacity:1;visibility:visible}
+@media (max-width:760px){.menu{order:3;width:100%;justify-content:space-between !important;gap:0 !important}.nav{padding:0 10px !important}.hdr{position:relative !important}.codebox{font-size:12.5px !important;padding:20px 18px !important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spin-border::after{animation:none}.nav,.btn,.chip,.fill,.top{transition:none}}
 </style>
 </head>
 <body>
+<div id="top" style="position: relative; background: #0C1211; color: #EEF4F2; font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif; font-size: 18px; line-height: 1.6">
 
-<header>
-  <div class="wrap">
-    <!-- EDIT: your name or brand -->
-    <a class="logo" href="#top">Harjeet Singh</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a>
-      <a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="Harjeet-Singh-Resume.pdf" target="_blank" rel="noopener" data-resume>Resume</a><a href="#contact">Contact</a>
-    </nav>
-  </div>
+<header class="hdr" style="position: sticky; top: 0; z-index: 20; background: rgba(12, 18, 17, 0.94); border-bottom: 1px solid #24332F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding-top: 14px; padding-bottom: 14px">
+<a href="#top" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 23px; font-weight: 800; letter-spacing: -0.02em; color: #EEF4F2; text-decoration: none; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Harjeet Singh</a>
+<nav class="menu" aria-label="Main" style="display: flex; align-items: center; gap: 8px"><a class="nav" href="#services" style="position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; font-size: 16px; font-weight: 600; color: #C9D6D2; text-decoration: none">Services</a><a class="nav" href="#work" style="position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; font-size: 16px; font-weight: 600; color: #C9D6D2; text-decoration: none">Work</a><a class="nav" href="#process" style="position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; font-size: 16px; font-weight: 600; color: #C9D6D2; text-decoration: none">Process</a><a class="nav" href="#about" style="position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; font-size: 16px; font-weight: 600; color: #C9D6D2; text-decoration: none">About</a></nav>
+<a class="btn btn-p" href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; font-size: 16px; font-weight: 700; text-decoration: none; background: var(--accent); color: #14120A">Let's talk</a>
+</div>
 </header>
 
-<main id="top">
-
-<!-- 1. HERO: EDIT headline, intro, facts -->
-<div class="hero-d">
-  <!-- EDIT: the floating labels. Use your own tools, file names or keywords. data-speed: higher = slower drift -->
-  <div class="layer l1" data-speed="0.18" aria-hidden="true"><i></i><i></i><i></i><br>checkout.php</div>
-  <div class="layer l2 hot" data-speed="0.4" aria-hidden="true">WooCommerce</div>
-  <div class="layer l3" data-speed="0.1" aria-hidden="true"><i></i><i></i><i></i><br>/api/booking</div>
-  <div class="layer l4" data-speed="0.3" aria-hidden="true">Elementor</div>
-  <div class="layer l5 hot" data-speed="0.22" aria-hidden="true">RTL ready</div>
-  <div class="wrap hero">
-  <h1>WordPress sites that <span>sell</span> and scale.</h1>
-  <p class="lead">I build WooCommerce stores, custom plugins and payment integrations for businesses and agencies. Based in Dharamshala, India, working with clients worldwide.</p>
-  <a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#work">See my work</a><a class="btn ghost" href="Harjeet-Singh-Resume.pdf" download>Download resume</a>
+<main>
+<section style="position: relative; overflow: hidden">
+<svg aria-hidden="true" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%"><path d="M-40 760L620 0H860L200 760Z" fill="#111B19"></path><path d="M760 760L1420 0H1540L880 760Z" fill="#111B19"></path><path d="M200 760L860 0M880 760L1540 0" stroke="#24332F" stroke-width="1"></path></svg>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; position: relative; padding-top: 72px; padding-bottom: 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 20px; font-weight: 700; color: var(--accent)">Hello, my name is</div>
+<h1 style="margin: 0; font-size: clamp(68px, 10.4vw, 132px); line-height: 0.92; font-weight: 800; letter-spacing: -0.02em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Harjeet<br>Singh</h1>
+<p style="margin: 0; max-width: 480px; font-size: 22px; line-height: 1.5; color: #C9D6D2">I build WooCommerce stores, custom WordPress plugins and payment integrations for businesses and agencies.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px"><a class="btn btn-p" href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 8px; font-size: 17px; font-weight: 600; text-decoration: none; background: var(--accent); color: #14120A; border: 2px solid var(--accent)">Start a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a><a class="btn btn-g" href="#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 8px; font-size: 17px; font-weight: 600; text-decoration: none; background: transparent; color: #EEF4F2; border: 2px solid #3A4D48">See my work</a></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="position: relative; min-height: 290px; border-radius: 12px; overflow: hidden; border: 1px solid #24332F"><!-- YOUR PHOTO: upload it as images/harjeet.jpg. Until then the initials show. -->
+<div aria-hidden="true" style="position: absolute; inset: 0; background: #1B2825; color: #F2B93B; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif; font-size: 96px; font-weight: 800; letter-spacing: -0.03em">HS</div>
+<img src="images/harjeet.jpg" alt="Harjeet Singh" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="spin-border" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; flex: 1; padding: 22px; display: flex; flex-direction: column; justify-content: center; gap: 4px"><div style="font-size: 60px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif"><span data-count="7" data-seconds="1">7</span>+</div><div style="font-size: 18px; line-height: 1.35; font-weight: 600">years building on WordPress</div></div>
+<div class="spin-border" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 4px"><div style="font-size: 18px; font-weight: 700; line-height: 1.35">Dharamshala, India</div><div style="font-size: 16px; line-height: 1.4; color: #B7C6C2">Working with clients worldwide</div></div>
+</div>
+<div class="codebox spin-border" aria-label="Sample of a WooCommerce payment gateway plugin" role="img" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; grid-column: 1 / -1; padding: 22px 24px; font-size: 14px; line-height: 1.7; font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">
+<div style="padding-left: 0; white-space: nowrap; color: #8FA39D">// checkout.php</div>
+<div style="padding-left: 0; white-space: nowrap; color: #EEF4F2"><span style="color: #4FC3AB">add_filter</span>(</div>
+<div style="padding-left: 28px; white-space: nowrap; color: #EEF4F2"><span style="color: var(--accent)">'woocommerce_payment_gateways'</span>,</div>
+<div style="padding-left: 28px; white-space: nowrap; color: #EEF4F2"><span style="color: var(--accent)">'hs_add_gateway'</span></div>
+<div style="padding-left: 0; white-space: nowrap; color: #EEF4F2">);</div>
+<div style="padding-left: 0; white-space: nowrap; color: #EEF4F2"><span style="color: #4FC3AB">function</span> hs_add_gateway( $gateways ) {</div>
+<div style="padding-left: 28px; white-space: nowrap; color: #EEF4F2">$gateways[] = <span style="color: var(--accent)">'HS_Razorpay'</span>;</div>
+<div style="padding-left: 28px; white-space: nowrap; color: #EEF4F2"><span style="color: #4FC3AB">return</span> $gateways;</div>
+<div style="padding-left: 0; white-space: nowrap; color: #EEF4F2">}</div>
 </div>
 </div>
-<div class="wrap">
-  <div class="facts">
-    <div><strong>7+</strong><span>years with WordPress</span></div>
-    <div><strong>25+</strong><span>websites delivered</span></div>
-    <div><strong>3</strong><span>payment gateways integrated (Razorpay, PayPal, PayUmoney)</span></div>
-    <div><strong>RTL</strong><span>Hebrew and right-to-left sites</span></div>
-  </div>
-  <div class="logos" aria-label="Brands I have worked with"><span>Telco</span><span>Netenrich</span><span>Precious Carbon</span><span>Norbulingka</span><span>BeautyBarn</span><span>Srishti Collective</span></div>
+</div>
+</section>
+
+<section aria-label="Brands I have worked with" style="border-top: 1px solid #24332F; border-bottom: 1px solid #24332F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 32px; padding-top: 30px; padding-bottom: 30px"><span style="white-space: nowrap; font-size: 24px; font-weight: 700; color: #A3B5B0; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Telco</span><span style="white-space: nowrap; font-size: 24px; font-weight: 700; color: #A3B5B0; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Organic Fiji</span><span style="white-space: nowrap; font-size: 24px; font-weight: 700; color: #A3B5B0; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Precious Carbon</span><span style="white-space: nowrap; font-size: 24px; font-weight: 700; color: #A3B5B0; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Netenrich</span><span style="white-space: nowrap; font-size: 24px; font-weight: 700; color: #A3B5B0; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Norbulingka</span><span style="white-space: nowrap; font-size: 24px; font-weight: 700; color: #A3B5B0; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">BeautyBarn</span></div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; padding-top: 88px; padding-bottom: 88px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 40px; align-items: center">
+<h2 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">From a single store to a feature no plugin covers</h2>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: clamp(64px, 7.6vw, 96px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); font-variant-numeric: tabular-nums; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif"><span data-count="25">25</span>+</div>
+<div style="font-size: 18px; color: #EEF4F2">websites delivered</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: clamp(64px, 7.6vw, 96px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); font-variant-numeric: tabular-nums; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif"><span data-count="3">3</span></div>
+<div style="font-size: 18px; color: #EEF4F2">payment gateways integrated</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: clamp(64px, 7.6vw, 96px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); font-variant-numeric: tabular-nums; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif"><span data-count="2">2</span></div>
+<div style="font-size: 18px; color: #EEF4F2">people: build and design</div>
+</div>
+</div>
+</section>
+
+<section id="services" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; padding-top: 32px; padding-bottom: 104px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 48px">
+<div style="position: relative; padding-top: 58px">
+<div style="position: absolute; top: 0; left: 0; font-size: 18px; font-weight: 700; color: var(--accent); font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">01.</div>
+<div class="ghost" aria-hidden="true" style="position: absolute; left: -4px; top: 22px; white-space: nowrap; font-size: clamp(76px, 11vw, 136px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Services</div>
+<h2 style="position: relative; margin: 0; padding-left: 18px; font-size: clamp(40px, 5vw, 60px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Services</h2>
 </div>
 
-<!-- 2. WORK: copy a whole card to add projects -->
-<section id="work">
-  <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="intro">Recent projects, each linking to the live site. Screenshots load from the images folder next to this file.</p>
-    <div class="grid">
-      <a class="card" href="https://organicfiji.com" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/organic-fiji.png</span><img src="images/organic-fiji.png" alt="Organic Fiji website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">WooCommerce store</span><h3>Organic Fiji</h3><p>Soap brand store, built end to end: design, products and checkout.</p></a>
-      <a class="card" href="https://preciouscarbon.com" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/precious-carbon.png</span><img src="images/precious-carbon.png" alt="Precious Carbon website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">WooCommerce, Vue.js</span><h3>Precious Carbon</h3><p>Custom WooCommerce templates, Vue.js product display and Razorpay payments.</p></a>
-      <a class="card" href="https://www.telco.com" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/telco.png</span><img src="images/telco.png" alt="Telco website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">Custom plugin</span><h3>Telco</h3><p>Partner portal plugin with custom templates and custom filters.</p></a>
-      <a class="card" href="https://taxiinindia.com" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/taxi-in-india.png</span><img src="images/taxi-in-india.png" alt="Taxi in India website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">Booking plugin</span><h3>Taxi in India</h3><p>Custom taxi booking plugin with a custom payment gateway.</p></a>
-      <a class="card" href="https://ezmobiledata.com" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/my-ez-mobile-data.png</span><img src="images/my-ez-mobile-data.png" alt="EZ Mobile Data website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">Migration, WooCommerce</span><h3>My EZ Mobile Data</h3><p>Shopify to WordPress migration with custom WooCommerce templates.</p></a>
-      <a class="card" href="https://accountabilityindia.in" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/accountibility.png</span><img src="images/accountiblity.png" alt="Accountability India website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">Custom post types</span><h3>Accountability India</h3><p>Twig templates, custom fields and post types, Razorpay and PayPal donations.</p></a>
-      <a class="card" href="https://beautybarn.in" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/beautybarn.png</span><img src="images/beautybarn.png" alt="BeautyBarn website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">REST API</span><h3>BeautyBarn</h3><p>Custom REST APIs for product data and payment integration.</p></a>
-      <a class="card" href="http://norbulingkahotels.org" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/norbulingka.png</span><img src="images/norbulingka.png" alt="Norbulingka website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">Custom theme</span><h3>Norbulingka</h3><p>Custom theme, Razorpay payments and changes to the booking system.</p></a>
-      <a class="card" href="https://www.milleventsky.com" target="_blank" rel="noopener">
-        <div class="shot"><span>Add screenshot: images/srishti-collective.png</span><img src="images/millennium-events.png" alt="MillenniumEvents website screenshot" loading="lazy" onerror="this.remove()"></div>
-        <span class="tag">Custom theme</span><h3>Millennium Events</h3><p>wedding planning and event management with booking functionality.</p></a>
-    </div>
-    <p class="more muted"><strong>More projects:</strong>
-<a href="https://indiplanner.com" target="_blank" rel="noopener">Indiplanner</a>,
-<a href="https://whatsupinindia.com" target="_blank" rel="noopener">What’s Up India</a>,
-<a href="https://eventsandoffers.com" target="_blank" rel="noopener">Events &amp; Offers</a>,
-<a href="https://www.himtrek.co.in" target="_blank" rel="noopener">Himtrek</a>,
-<a href="https://accountabilityindia.in" target="_blank" rel="noopener">Accountability India</a>,
-<a href="https://www.citizenshealth.in" target="_blank" rel="noopener">Citizens Health</a>,
-<a href="https://prowessadvisors.com" target="_blank" rel="noopener">Prowess Advisors</a>,
-<a href="https://decisionsix.com" target="_blank" rel="noopener">Decision Six</a>,
-<a href="https://cerebralsolutions.in" target="_blank" rel="noopener">Cerebral Solutions</a>,
-<a href="https://www.videovolunteers.org" target="_blank" rel="noopener">Video Volunteers</a>,
-<a href="https://sarayutrust.org" target="_blank" rel="noopener">Sarayu Trust</a>,
-Netenrich, Cellworks, Examslo, Heal Security News, Republik, Kalpvriksha Fund, Drift, Cinqo Me, Prapti Consulting.</p>
-  </div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 20px; margin-bottom: 20px">
+<div class="spin-border" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px">
+<div style="color: var(--accent)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.5l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 8H6.3"></path><circle cx="9.5" cy="20" r="1.2"></circle><circle cx="17" cy="20" r="1.2"></circle></svg></div>
+<h3 style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">WooCommerce stores</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B7C6C2; max-width: 440px">Custom templates, product setup and checkout flows that fit how you sell.</p>
+<p style="margin: auto 0 0; padding-top: 18px; border-top: 1px solid #24332F; font-size: 16px; line-height: 1.5; color: #A3B5B0">Built for <span style="color: #EEF4F2; font-weight: 600">Organic Fiji, Precious Carbon and My EZ Mobile Data</span></p>
+</div>
+<div class="spin-border" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px">
+<div style="color: var(--accent)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5"></path><path d="M6 8h12v4a6 6 0 0 1-12 0z"></path><path d="M12 18v3"></path></svg></div>
+<h3 style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Custom plugins</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B7C6C2; max-width: 440px">Partner portals, taxi and hotel booking, job portals and role-based dashboards.</p>
+<p style="margin: auto 0 0; padding-top: 18px; border-top: 1px solid #24332F; font-size: 16px; line-height: 1.5; color: #A3B5B0">Built for <span style="color: #EEF4F2; font-weight: 600">Telco, Taxi in India, Netenrich and Heal Security News</span></p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 20px">
+<div class="fill" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; background-image: linear-gradient(rgba(19, 28, 26, 0.58) 0, #131C1A 64%); padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="color: #4FC3AB"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Payment gateways</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">Razorpay, PayPal, PayUmoney and custom gateway integrations.</p>
+</div>
+<div class="fill" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; background-image: linear-gradient(rgba(19, 28, 26, 0.58) 0, #131C1A 64%); padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="color: #4FC3AB"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4"></path><path d="M20 16H6M10 12l-4 4 4 4"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Migrations</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">Shopify to WordPress, host moves and safe version upgrades.</p>
+</div>
+<div class="fill" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; background-image: linear-gradient(rgba(19, 28, 26, 0.58) 0, #131C1A 64%); padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="color: #4FC3AB"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">APIs</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">Custom REST APIs, HubSpot forms and Vue.js with WooCommerce.</p>
+</div>
+<div class="fill" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; background-image: linear-gradient(rgba(19, 28, 26, 0.58) 0, #131C1A 64%); padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="color: #4FC3AB"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6H8M20 12H4M20 18h-9"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">RTL sites</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">Hebrew and other right-to-left layouts, built in Elementor.</p>
+</div>
+</div>
 </section>
 
-<!-- 3. SERVICES -->
-<section id="services" class="alt">
-  <div class="wrap">
-    <h2>What I can do for you</h2>
-    <p class="intro">From a single store to a custom feature that no plugin covers.</p>
-    <div class="services">
-      <div><h3>WooCommerce stores</h3><p>Custom templates, product setup and checkout flows that fit how you sell.</p></div>
-      <div><h3>Custom plugins</h3><p>Partner portals, taxi and hotel booking, job portals and role-based dashboards.</p></div>
-      <div><h3>Payment gateways</h3><p>Razorpay, PayPal, PayUmoney and custom gateway integrations.</p></div>
-      <div><h3>Migrations and upgrades</h3><p>Shopify to WordPress, WordPress migrations and safe version upgrades.</p></div>
-      <div><h3>APIs and integrations</h3><p>Custom REST APIs, HubSpot forms through the API and Vue.js with WooCommerce products.</p></div>
-      <div><h3>Multilingual and RTL sites</h3><p>Hebrew and other right-to-left layouts that look right on every screen.</p></div>
-    </div>
-  </div>
+<section id="work" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; padding-top: 32px; padding-bottom: 104px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 48px">
+<div style="position: relative; padding-top: 58px">
+<div style="position: absolute; top: 0; left: 0; font-size: 18px; font-weight: 700; color: var(--accent); font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">02.</div>
+<div class="ghost" aria-hidden="true" style="position: absolute; left: -4px; top: 22px; white-space: nowrap; font-size: clamp(76px, 11vw, 136px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Work</div>
+<h2 style="position: relative; margin: 0; padding-left: 18px; font-size: clamp(40px, 5vw, 60px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Work</h2>
+</div>
+<p style="margin: 0; max-width: 380px; font-size: 18px; line-height: 1.5; color: #B7C6C2">Live client sites, from online stores to booking systems and partner portals.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 28px; margin-bottom: 56px">
+<a class="work" href="https://www.telco.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><div style="height: 350px; overflow: hidden; border-radius: 11px"><img loading="lazy" decoding="async" src="images/telco.jpg" alt="Telco website, homepage" style="display: block; width: 100%; height: auto"></div></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Telco</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">Custom plugin</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Partner portal plugin with custom templates and filters.</p>
+</div></a>
+<a class="work" href="https://organicfiji.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><div style="height: 350px; overflow: hidden; border-radius: 11px"><img loading="lazy" decoding="async" src="images/organic-fiji.jpg" alt="Organic Fiji website, homepage" style="display: block; width: 100%; height: auto"></div></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Organic Fiji</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">WooCommerce store</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Soap brand store built end to end: design, products and checkout.</p>
+</div></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 28px; margin-bottom: 56px">
+<a class="work" href="https://preciouscarbon.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/precious-carbon.jpg" alt="Precious Carbon website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Precious Carbon</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">WooCommerce and Vue.js</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Custom product templates, Vue.js product display and Razorpay.</p>
+</div></a>
+<a class="work" href="https://taxiinindia.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/taxi-in-india.jpg" alt="Taxi in India website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Taxi in India</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">Booking plugin</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Custom taxi booking plugin with its own payment gateway.</p>
+</div></a>
+<a class="work" href="https://myezmobiledata.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/my-ez-mobile-data.jpg" alt="My EZ Mobile Data website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">My EZ Mobile Data</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">Migration</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Shopify to WordPress, with custom WooCommerce templates.</p>
+</div></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 24px; margin-bottom: 56px">
+<a class="work" href="https://beautybarn.in" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/beautybarn.jpg" alt="BeautyBarn website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">BeautyBarn</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">REST API</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Custom APIs for product data and payments.</p>
+</div></a>
+<a class="work" href="http://norbulingkahotels.org" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/norbulingka.jpg" alt="Norbulingka website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Norbulingka</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">Custom theme</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Hotel site with Razorpay and booking changes.</p>
+</div></a>
+<a class="work" href="https://www.milleventsky.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/millennium-events.jpg" alt="Millennium Events website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Millennium Events</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">Custom theme</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Wedding and event planning site.</p>
+</div></a>
+<a class="work" href="https://accountabilityindia.in" target="_blank" rel="noopener" style="display: block; text-decoration: none">
+<div class="spin-border" style="position: relative; border-radius: 12px; border: 1px solid #24332F; background: #131C1A"><img loading="lazy" decoding="async" src="images/accountability.jpg" alt="Accountability India website homepage" style="display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; border-radius: 11px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 18px 4px 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 23px; line-height: 1.25; font-weight: 700; color: #EEF4F2; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Accountability India</h3><span style="color: var(--accent); display: inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></div>
+<div style="font-size: 15px; font-weight: 600; color: #4FC3AB">Content site</div>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: #B7C6C2">Custom plugin and AJAX load more.</p>
+</div></a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px; padding-top: 36px; border-top: 1px solid #24332F">
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">More projects</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a class="chip" href="https://indiplanner.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Indiplanner</a><a class="chip" href="https://whatsupinindia.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">What's Up India</a><a class="chip" href="https://sarayutrust.org" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Sarayu Trust</a><a class="chip" href="https://www.srishtimanipalinstitute.in" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Srishti Collective</a><a class="chip" href="https://eventsandoffers.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Events &amp; Offers</a><a class="chip" href="https://www.himtrek.co.in" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Himtrek</a><a class="chip" href="https://www.citizenshealth.in" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Citizens Health</a><a class="chip" href="https://prowessadvisors.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Prowess Advisors</a><a class="chip" href="https://decisionsix.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Decision Six</a><a class="chip" href="https://cerebralsolutions.in" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Cerebral Solutions</a><a class="chip" href="https://www.videovolunteers.org" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; border: 1px solid #3A4D48; border-radius: 8px; font-size: 16px; font-weight: 600; color: #EEF4F2; text-decoration: none">Video Volunteers</a></div>
+</div>
 </section>
 
-<!-- 4. PROCESS: EDIT the steps to match how you really work -->
-<section id="process">
-  <div class="wrap">
-    <h2>How a project works</h2>
-    <p class="intro">Clear steps, so you always know what happens next.</p>
-    <ol class="steps">
-      <li><h3>Discovery</h3><p>We talk through goals, content and budget. You get a written scope.</p></li>
-      <li><h3>Proposal</h3><p>A fixed price and timeline, agreed before any work starts.</p></li>
-      <li><h3>Design and build</h3><p>I design and build the site, and you review a staging site along the way.</p></li>
-      <li><h3>Launch</h3><p>Testing, migration and go-live, with a checklist.</p></li>
-      <li><h3>Support</h3><p>[30 days] of free fixes, then optional monthly care.</p></li>
-    </ol>
-  </div>
+<section id="process" style="background: #111917; border-top: 1px solid #24332F; border-bottom: 1px solid #24332F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; padding-top: 96px; padding-bottom: 96px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 48px">
+<div style="position: relative; padding-top: 58px">
+<div style="position: absolute; top: 0; left: 0; font-size: 18px; font-weight: 700; color: var(--accent); font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">03.</div>
+<div class="ghost" aria-hidden="true" style="position: absolute; left: -4px; top: 22px; white-space: nowrap; font-size: clamp(76px, 11vw, 136px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Process</div>
+<h2 style="position: relative; margin: 0; padding-left: 18px; font-size: clamp(40px, 5vw, 60px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Process</h2>
+</div>
+
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 28px">
+<li style="position: relative; padding-top: 26px; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent)"></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Discovery</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">We talk through goals, content and budget. You get a written scope.</p></li>
+<li style="position: relative; padding-top: 26px; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent)"></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Proposal</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">A fixed price and timeline, agreed before any work starts.</p></li>
+<li style="position: relative; padding-top: 26px; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent)"></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Design and build</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">You review a staging site along the way, not just at the end.</p></li>
+<li style="position: relative; padding-top: 26px; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent)"></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Launch</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">Testing, migration and go-live, worked through a checklist.</p></li>
+<li style="position: relative; padding-top: 26px; display: flex; flex-direction: column; gap: 10px"><span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent)"></span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Support</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #B7C6C2">Fixes after launch, then optional monthly care.</p></li>
+</ol>
+</div>
 </section>
 
-<!-- 5. PRICING: EDIT names, prices and lists. Delete this section if you quote per project. -->
-<section id="pricing" class="alt">
-  <div class="wrap">
-    <h2>Packages</h2>
-    <p class="intro">Starting prices. Every project gets a fixed quote after a short call.</p>
-    <div class="plans">
-      <div class="plan"><h3>Starter site</h3><div class="price">From ₹20,000</div><span class="muted">From $500 for international clients. 5 pages, about 2 weeks.</span>
-        <ul><li>Custom design</li><li>Mobile-ready</li><li>Basic SEO setup</li></ul><a class="btn ghost" href="#contact">Ask about this</a></div>
-      <div class="plan pick"><h3>WooCommerce store</h3><div class="price">[$000]</div><span class="muted">[up to 50 products, 4 weeks]</span>
-        <ul><li>Payment gateway setup</li><li>Shipping and tax rules</li><li>Speed tuning</li><li>[30 days] support</li></ul><a class="btn" href="#contact">Ask about this</a></div>
-      <div class="plan"><h3>Custom plugin</h3><div class="price">[$000]</div><span class="muted">[scoped per project]</span>
-        <ul><li>Written spec first</li><li>Tested and documented</li><li>Source code is yours</li></ul><a class="btn ghost" href="#contact">Ask about this</a></div>
-    </div>
-  </div>
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; padding-top: 104px; padding-bottom: 104px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 48px">
+<div style="position: relative; padding-top: 58px">
+<div style="position: absolute; top: 0; left: 0; font-size: 18px; font-weight: 700; color: var(--accent); font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">04.</div>
+<div class="ghost" aria-hidden="true" style="position: absolute; left: -4px; top: 22px; white-space: nowrap; font-size: clamp(76px, 11vw, 136px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">About</div>
+<h2 style="position: relative; margin: 0; padding-left: 18px; font-size: clamp(40px, 5vw, 60px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">About</h2>
+</div>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 64px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 26px; line-height: 1.4; font-weight: 600">I'm a WordPress and WooCommerce developer with more than seven years in PHP, JavaScript and custom plugin work.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #B7C6C2">My work ranges from content sites and student portals to online stores, booking systems and partner portals.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #B7C6C2">I work as a two-person team with my sister, who handles front-end design. You get the build and the polish from the same place.</p>
+<div style="padding-top: 8px"><a class="btn btn-g" href="Harjeet-Singh-Resume.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 8px; font-size: 17px; font-weight: 600; text-decoration: none; background: transparent; color: #EEF4F2; border: 2px solid #3A4D48">Download resume</a></div>
+</div>
+<dl style="margin: 0; border-bottom: 1px solid #24332F">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-top: 1px solid #24332F"><dt style="flex: 0 0 110px; font-size: 17px; font-weight: 700; color: #4FC3AB">Backend</dt><dd style="flex: 1 1 240px; margin: 0; font-size: 17px; line-height: 1.5; color: #EEF4F2">PHP, RDBMS, NoSQL, REST APIs, Node.js</dd></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-top: 1px solid #24332F"><dt style="flex: 0 0 110px; font-size: 17px; font-weight: 700; color: #4FC3AB">Frontend</dt><dd style="flex: 1 1 240px; margin: 0; font-size: 17px; line-height: 1.5; color: #EEF4F2">JavaScript, jQuery, Vue.js, HTML, CSS</dd></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-top: 1px solid #24332F"><dt style="flex: 0 0 110px; font-size: 17px; font-weight: 700; color: #4FC3AB">WordPress</dt><dd style="flex: 1 1 240px; margin: 0; font-size: 17px; line-height: 1.5; color: #EEF4F2">WooCommerce, Elementor, Twig templating, custom plugins, migrations, upgrades</dd></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-top: 1px solid #24332F"><dt style="flex: 0 0 110px; font-size: 17px; font-weight: 700; color: #4FC3AB">Payments</dt><dd style="flex: 1 1 240px; margin: 0; font-size: 17px; line-height: 1.5; color: #EEF4F2">Razorpay, PayPal, PayUmoney, custom gateways</dd></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-top: 1px solid #24332F"><dt style="flex: 0 0 110px; font-size: 17px; font-weight: 700; color: #4FC3AB">Tools</dt><dd style="flex: 1 1 240px; margin: 0; font-size: 17px; line-height: 1.5; color: #EEF4F2">Git</dd></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-top: 1px solid #24332F"><dt style="flex: 0 0 110px; font-size: 17px; font-weight: 700; color: #4FC3AB">Education</dt><dd style="flex: 1 1 240px; margin: 0; font-size: 17px; line-height: 1.5; color: #EEF4F2">Bachelor of Computer Applications, Himachal Pradesh University</dd></div>
+</dl>
+</div>
 </section>
 
-<!-- 6. TESTIMONIALS: replace with real client quotes -->
-<section id="testimonials">
-  <div class="wrap">
-    <h2>What clients say</h2>
-    <p class="intro">[Short quotes from real clients. Ask permission to use their name.]</p>
-    <div class="quotes">
-      <blockquote><p>[A sentence or two about the result and what it was like to work with you.]</p><footer>[Client name], [role, company]</footer></blockquote>
-      <blockquote><p>[A sentence or two about the result and what it was like to work with you.]</p><footer>[Client name], [role, company]</footer></blockquote>
-    </div>
-  </div>
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; padding-bottom: 96px">
+<div class="spin-border" style="position: relative; box-sizing: border-box; background: #131C1A; border: 1px solid #24332F; border-radius: 12px; padding: clamp(32px, 6vw, 80px)">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 18px; font-weight: 700; color: var(--accent); font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">05.</div>
+<h2 style="margin: 0; max-width: 820px; font-size: clamp(42px, 6.4vw, 80px); line-height: 1; font-weight: 800; letter-spacing: -0.015em; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif">Let's talk about your project</h2>
+<p style="margin: 0; max-width: 560px; font-size: 20px; line-height: 1.55; color: #C9D6D2">Tell me what you're building and your timeline. I'll reply with questions or a rough plan.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px"><a class="btn btn-p" href="mailto:singhharjeet1922@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 8px; font-size: 17px; font-weight: 600; text-decoration: none; background: var(--accent); color: #14120A; border: 2px solid var(--accent)">Email me <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a><a class="btn btn-g" href="https://github.com/singhharjeet1922" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 8px; font-size: 17px; font-weight: 600; text-decoration: none; background: transparent; color: #EEF4F2; border: 2px solid #3A4D48">GitHub</a></div>
+<div style="font-size: 18px; color: #B7C6C2; overflow-wrap: anywhere">singhharjeet1922@gmail.com</div>
+</div>
+</div>
 </section>
-
-<!-- 7. ABOUT + TOOLS -->
-<section id="about" class="alt">
-  <div class="layer deco d1" data-speed="0.25" aria-hidden="true"></div>
-  <div class="layer deco d2" data-speed="0.45" aria-hidden="true"></div>
-  <div class="wrap about">
-    <div>
-      <h2>About me</h2>
-      <p>I'm Harjeet, a WordPress and WooCommerce developer based in Dharamshala, India, with more than seven years of experience in PHP, JavaScript and custom WordPress development.</p>
-      <p>My work ranges from content sites and student portals to WooCommerce stores, booking systems and partner portals, with a focus on custom plugins and payment integrations.</p>
-      <p><strong>Education:</strong> Bachelor of Computer Applications, Himachal Pradesh University.</p>
-      <a class="btn" href="#contact">Work with me</a><a class="btn ghost" href="Harjeet-Singh-Resume.pdf" download>Download resume</a>
-    </div>
-    <div>
-      <h3>Skills</h3>
-      <ul class="skills">
-        <li>PHP</li><li>RDBMS</li><li>NoSQL</li><li>JavaScript</li><li>jQuery</li><li>Vue.js</li><li>HTML and CSS</li>
-        <li>WordPress</li><li>WooCommerce</li><li>Twig templating</li><li>Custom plugins</li><li>REST APIs</li><li>Payment gateways</li><li>Git</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 8. FAQ: EDIT questions and answers -->
-<section id="faq">
-  <div class="wrap">
-    <h2>Questions people ask</h2>
-    <p class="intro">Still unsure? Send a message and I'll answer within [one business day].</p>
-    <details><summary>How long does a project take?</summary><p>[A simple site takes about two weeks and a store about four. Custom work depends on scope.]</p></details>
-    <details><summary>Do you work with clients outside India?</summary><p>[Yes. I work remotely and share progress on a staging site and by [email/WhatsApp/Slack].]</p></details>
-    <details><summary>How do payments work?</summary><p>[Example: 50% to start, 50% at launch. Add your accepted payment methods.]</p></details>
-    <details><summary>Who owns the website and code?</summary><p>[You do, once the final payment is made.]</p></details>
-    <details><summary>Can you fix or take over an existing site?</summary><p>[Yes. I start with a short audit so you know what needs work before you commit.]</p></details>
-  </div>
-</section>
-
-<!-- 9. CONTACT: set the form action (see notes) and your links -->
-<section id="contact" class="alt">
-  <div class="wrap contact">
-    <div>
-      <h2>Have a project in mind?</h2>
-      <p class="intro">Tell me what you're building and your timeline. I'll reply with questions or a rough plan.</p>
-      <div class="links">
-        <a href="mailto:singhharjeet1922@gmail.com">singhharjeet1922@gmail.com</a>
-        <a href="https://github.com/singhharjeet1922" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/YOUR_HANDLE" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-    <!-- EDIT: sign up free at formspree.io, create a form, and paste its URL into action -->
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-      <label>Name<input name="name" required autocomplete="name"></label>
-      <label>Email<input type="email" name="email" required autocomplete="email"></label>
-      <label>What do you need?
-        <select name="type"><option>WooCommerce store</option><option>New website</option><option>Custom plugin</option><option>Redesign</option><option>Fix or support</option><option>Something else</option></select>
-      </label>
-      <label>Project details<textarea name="message" required></textarea></label>
-      <button class="btn" type="submit">Send message</button>
-    </form>
-  </div>
-</section>
-
 </main>
 
-<footer class="site">
-  <div class="wrap"><span>&copy; <span id="y">2026</span> Harjeet Singh</span><span><a href="#top">Back to top</a></span></div>
+<footer style="border-top: 1px solid #24332F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 3.2vw, 40px); box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 32px; padding-bottom: 32px; font-size: 16px; color: #A3B5B0"><span>&copy; <span id="year">2026</span> Harjeet Singh</span><span>WordPress and WooCommerce developer, Dharamshala, India</span></div>
 </footer>
 
-<script>
-document.getElementById("y").textContent=new Date().getFullYear();
-if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
-document.querySelectorAll(".card").forEach(function(c){
- c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-  c.style.transform="rotateY("+((x-.5)*14)+"deg) rotateX("+((.5-y)*14)+"deg) scale(1.02)"});
- c.addEventListener("mouseleave",function(){c.style.transform=""})})}
-
-if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
-var L=[].slice.call(document.querySelectorAll(".layer")),mx=0,busy=false;
-function draw(){busy=false;L.forEach(function(l){var p=l.parentElement.getBoundingClientRect();
- if(p.bottom<-200||p.top>innerHeight+200)return;
- var s=parseFloat(l.dataset.speed),off=p.top+p.height/2-innerHeight/2;
- l.style.transform="translate3d("+(mx*60*s)+"px,"+(-off*s)+"px,0) rotate("+(off*s*.015)+"deg)"})}
-function ask(){if(!busy){busy=true;requestAnimationFrame(draw)}}
-addEventListener("scroll",ask,{passive:true});addEventListener("resize",ask);
-addEventListener("mousemove",function(e){mx=e.clientX/innerWidth-.5;ask()});draw()}
-</script>
-
-<!-- RESUME POPUP: opens from the Resume menu link, then downloads the PDF after 2 seconds -->
-<div class="rmodal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="rmTitle" hidden>
-  <div class="rbox">
-    <div class="rbar">
-      <strong id="rmTitle">Resume</strong>
-      <span id="rmStatus" class="muted" aria-live="polite"></span>
-      <a class="btn" id="rmDownload" href="Harjeet-Singh-Resume.pdf" download>Download now</a>
-      <button type="button" class="btn ghost" id="rmClose">Close</button>
-    </div>
-    <iframe id="rmFrame" title="Resume preview"></iframe>
-    <p class="rnote">Preview not showing on your phone? <a href="Harjeet-Singh-Resume.pdf" download>Download the PDF</a> instead.</p>
-  </div>
+<a class="top" href="#top" aria-label="Back to top" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: var(--accent); color: #14120A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg></a>
 </div>
 <script>
-(function(){
-var PDF="Harjeet-Singh-Resume.pdf",DELAY=2; /* EDIT: change DELAY to change the seconds before the download starts */
-var link=document.querySelector("[data-resume]"),m=document.getElementById("resumeModal"),
-    frame=document.getElementById("rmFrame"),status=document.getElementById("rmStatus"),
-    closeBtn=document.getElementById("rmClose"),dl=document.getElementById("rmDownload"),timer=null,last=null;
-if(!link||!m)return;
-function download(){var a=document.createElement("a");a.href=PDF;a.download="Harjeet-Singh-Resume.pdf";document.body.appendChild(a);a.click();a.remove();status.textContent="Download started."}
-function open(e){
-  e.preventDefault();last=document.activeElement;
-  m.hidden=false;document.body.style.overflow="hidden";
-  frame.src=PDF+"#toolbar=0&navpanes=0";closeBtn.focus();
-  var n=DELAY;status.textContent="Your download starts in "+n+"s...";
-  clearInterval(timer);
-  timer=setInterval(function(){n--;
-    if(n>0){status.textContent="Your download starts in "+n+"s..."}
-    else{clearInterval(timer);download()}},1000);
-}
-function close(){
-  clearInterval(timer);m.hidden=true;document.body.style.overflow="";frame.src="about:blank";
-  if(last&&last.focus)last.focus();
-}
-link.addEventListener("click",open);
-closeBtn.addEventListener("click",close);
-m.addEventListener("click",function(e){if(e.target===m)close()});
-dl.addEventListener("click",function(){clearInterval(timer);status.textContent="Download started."});
-document.addEventListener("keydown",function(e){
-  if(m.hidden)return;
-  if(e.key==="Escape")close();
-  if(e.key==="Tab"){var f=[dl,closeBtn,m.querySelector(".rnote a")],i=f.indexOf(document.activeElement);
-    if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}
-    else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}
-});
+(function () {
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Back to top button appears after scrolling
+  var topBtn = document.querySelector(".top");
+  function onScroll() { topBtn.setAttribute("data-on", window.scrollY > 600 ? "1" : "0"); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Numbers count up from 0 when they come into view
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  function count(el) {
+    var end = Number(el.dataset.count), ms = 1000 * Number(el.dataset.seconds || 2), start = performance.now();
+    requestAnimationFrame(function tick(now) {
+      var p = Math.min(1, Math.max(0, (now - start) / ms));
+      el.textContent = Math.round(end * (1 - (1 - p) * (1 - p)));
+      if (p < 1) requestAnimationFrame(tick);
+    });
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      count(e.target);
+    });
+  });
+  document.querySelectorAll("[data-count]").forEach(function (el) { el.textContent = "0"; io.observe(el); });
 })();
 </script>
 </body>
